@@ -6,6 +6,24 @@
   <meta name="theme-color" content="#000000">
   <meta name="description" content="DLS Dev — студия разработки Давида Лайта. Создаём игры и сервисы, в которые приятно возвращаться.">
   <title>DLS Dev — Студия разработки Давида Лайта</title>
+  <link rel="canonical" href="https://dlsdev.site/">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DLS Dev">
+  <meta property="og:title" content="DLS Dev — студия разработки Давида Лайта">
+  <meta property="og:description" content="Создаём игры и сервисы: браузерный симулятор DLS Drop, мобильный шутер GD Strike и API-шлюз DLS AI Gateway.">
+  <meta property="og:url" content="https://dlsdev.site/">
+  <meta property="og:image" content="https://dlsdev.site/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DLS Dev — студия разработки Давида Лайта">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DLS Dev — студия разработки Давида Лайта">
+  <meta name="twitter:description" content="Создаём игры и сервисы: DLS Drop, GD Strike и DLS AI Gateway.">
+  <meta name="twitter:image" content="https://dlsdev.site/og-image.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root{color-scheme:dark;--glass:rgba(255,255,255,.04);--edge:rgba(255,255,255,.1);--text:#f5f5f7;--muted:#a1a1aa;--blue:#0071e3;--ease:cubic-bezier(.22,1,.36,1)}
@@ -13,23 +31,30 @@
     .ambient{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:#000}.orb{position:absolute;border-radius:50%;filter:blur(120px);opacity:.17;will-change:transform;animation:drift 22s ease-in-out infinite alternate}.orb.blue{width:min(56vw,700px);height:min(56vw,700px);background:#0071e3;left:-15%;top:12%}.orb.silver{width:min(48vw,580px);height:min(48vw,580px);background:#dce8ff;right:-13%;top:36%;opacity:.105;animation-delay:-9s}.orb.deep{width:42vw;height:42vw;min-width:320px;min-height:320px;background:#003b85;left:35%;bottom:-30%;opacity:.14;animation-delay:-14s}@keyframes drift{to{transform:translate3d(7vw,-5vh,0) scale(1.13)}}
     .wrap{width:min(1080px,calc(100% - 40px));margin-inline:auto}.island{position:fixed;z-index:20;top:20px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:20px;padding:8px 10px 8px 20px;border-radius:9999px;background:rgba(25,25,28,.65);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 12px 40px #0008}.brand{font-size:14px;letter-spacing:-.035em;font-weight:650;white-space:nowrap}.nav{display:flex;align-items:center;gap:3px}.nav button{white-space:nowrap;border:0;background:transparent;color:#b5b5bc;padding:9px 12px;border-radius:9999px;font-size:12px;cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease)}.nav button:hover,.nav button[aria-current=page]{color:white;background:rgba(255,255,255,.1)}.badge{display:inline-grid;place-items:center;width:16px;height:16px;margin-left:5px;border-radius:50%;background:rgba(255,255,255,.14);font-size:9px}
     main{min-height:calc(100vh - 100px);padding-top:1px}.page{display:none;opacity:0;transform:translateY(14px) scale(.985);transform-origin:50% 15%;}.page.active{display:block;animation:pageIn .65s var(--ease) forwards}@keyframes pageIn{to{opacity:1;transform:translateY(0) scale(1)}}.hero{text-align:center;padding:178px 0 82px}.eyebrow{color:#a1a1aa;text-transform:uppercase;letter-spacing:.17em;font-size:10px;font-weight:600;margin:0 0 22px}.hero h1{font-size:clamp(68px,12vw,132px);font-weight:650;line-height:.95;letter-spacing:-.085em;margin:0}.hero-copy{max-width:610px;margin:25px auto 0;color:#b5b5bd;font-size:clamp(15px,2vw,19px);line-height:1.65;letter-spacing:-.015em}
-    .glass{position:relative;isolation:isolate;overflow:hidden;background:var(--glass);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 20px 60px rgba(0,0,0,.22);border-radius:28px}.glass:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(380px circle at var(--shine-x,50%) var(--shine-y,0%),rgba(255,255,255,.12),transparent 62%);opacity:.75;transition:opacity .3s}.pill{--x:50%;--y:50%;position:relative;isolation:isolate;overflow:hidden;display:inline-flex;justify-content:center;align-items:center;gap:12px;min-height:54px;padding:0 25px;border:1px solid rgba(255,255,255,.18);border-radius:9999px;background:rgba(255,255,255,.1);color:#fff;font-size:13px;font-weight:600;letter-spacing:-.01em;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 8px 30px #0005;backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);cursor:pointer;transform:translate3d(var(--tx,0),var(--ty,0),0) scale(var(--scale,1));transition:transform .5s var(--ease),background .35s var(--ease),border-color .35s var(--ease);touch-action:pan-y}.pill:before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(170px circle at var(--x) var(--y),rgba(255,255,255,.25),transparent 70%);opacity:0;transition:opacity .35s}.pill:hover:before,.pill.is-lit:before{opacity:1}.pill:hover{--scale:1.04;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28)}.pill:active{--scale:.98}.hero .pill{margin-top:32px}.arrow{font-size:16px;line-height:1}
-    .section{padding:20px 0 92px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}.section-head h2,.page-head h1{margin:0;font-size:clamp(26px,4vw,38px);letter-spacing:-.06em;font-weight:600}.section-note{margin:0;color:var(--muted);font-size:12px;line-height:1.6}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.direction{padding:25px;min-height:190px;transform-style:preserve-3d;will-change:transform;transition:transform .28s var(--ease),border-color .3s}.direction:hover{border-color:rgba(255,255,255,.2)}.card-number{font-size:11px;color:#909098;font-variant-numeric:tabular-nums}.direction h3{margin:43px 0 9px;font-size:17px;letter-spacing:-.04em;font-weight:550}.direction p{margin:0;color:#a1a1aa;font-size:13px;line-height:1.7}
-    .page-head{padding:160px 0 28px}.page-head .eyebrow{margin-bottom:14px}.page-head p:last-child{margin:13px 0 0;color:#a1a1aa;font-size:14px}.catalog{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,.8fr);gap:15px;padding-bottom:90px}.game{padding:30px;min-height:345px;display:flex;flex-direction:column;transform-style:preserve-3d;will-change:transform;transition:transform .28s var(--ease),border-color .3s}.game-meta{display:flex;justify-content:space-between;align-items:center;color:#a1a1aa;font-size:11px;letter-spacing:.04em}.available{border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 10px;letter-spacing:0;color:#d5d5db}.game h2{margin:43px 0 9px;font-size:clamp(38px,5vw,56px);letter-spacing:-.075em;font-weight:650}.tags{color:#b7b7bf;font-size:12px}.game>p{max-width:570px;margin:18px 0 26px;color:#b1b1b9;font-size:14px;line-height:1.8}.game .pill{align-self:flex-start;margin-top:auto}.slot{min-height:345px;padding:25px;display:flex;flex-direction:column;justify-content:space-between;opacity:.75;transform-style:preserve-3d;will-change:transform;transition:transform .28s var(--ease)}.slot-icon{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.15);border-radius:14px;color:#aaa;font-size:18px}.slot h3{font-size:16px;font-weight:550;letter-spacing:-.03em;margin:0 0 8px}.slot p{margin:0;color:#9999a2;font-size:13px;line-height:1.7}
-    .about-card{max-width:740px;padding:30px;margin:0 0 92px}.about-card h2{font-size:22px;letter-spacing:-.05em;margin:0 0 15px}.about-card p{color:#b4b4bc;font-size:14px;line-height:1.85;margin:0}.about-card p+p{margin-top:12px}.footer{border-top:1px solid rgba(255,255,255,.1);padding:22px 0 27px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px}.footer .brand{font-size:13px}.footer p{margin:0;color:#85858e;font-size:11px}
+    .glass{position:relative;isolation:isolate;overflow:hidden;background:var(--glass);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 20px 60px rgba(0,0,0,.22);border-radius:28px}.glass:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(380px circle at var(--shine-x,50%) var(--shine-y,0%),rgba(255,255,255,.12),transparent 62%);opacity:.75;transition:opacity .3s}.pill{--x:50%;--y:50%;position:relative;isolation:isolate;overflow:hidden;display:inline-flex;justify-content:center;align-items:center;gap:12px;min-height:54px;padding:0 25px;border:1px solid rgba(255,255,255,.18);border-radius:9999px;background:rgba(255,255,255,.1);color:#fff;font-size:13px;font-weight:600;letter-spacing:-.01em;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 8px 30px #0005;backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);cursor:pointer;transform:translate3d(var(--tx,0),var(--ty,0),0) scale(var(--scale,1));transition:transform .5s var(--ease),background .35s var(--ease),border-color .35s var(--ease);touch-action:pan-y}.pill:before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(170px circle at var(--x) var(--y),rgba(255,255,255,.25),transparent 70%);opacity:0;transition:opacity .35s}.pill:hover:before,.pill.is-lit:before{opacity:1}.pill:hover{--scale:1.04;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28)}.pill:active{--scale:.98}.hero .pill{margin-top:32px}.arrow{font-size:16px;line-height:1}.ic{width:16px;height:16px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.arrow .ic{width:15px;height:15px}
+    .section{padding:20px 0 92px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}.section-head h2,.page-head h1{margin:0;font-size:clamp(26px,4vw,38px);letter-spacing:-.06em;font-weight:600}.section-note{margin:0;color:var(--muted);font-size:12px;line-height:1.6}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.direction{padding:25px;min-height:190px;transform-style:preserve-3d;will-change:transform;transition:transform .28s var(--ease),border-color .3s}.direction:hover{border-color:rgba(255,255,255,.2)}.card-number{font-size:11px;color:#909098;font-variant-numeric:tabular-nums}.direction h3{margin:43px 0 9px;font-size:17px;letter-spacing:-.04em;font-weight:550}.direction p{margin:0;color:#a1a1aa;font-size:13px;line-height:1.7}.direction-project{display:inline-flex;align-items:center;margin-top:15px;padding:5px 12px;border:1px solid rgba(255,255,255,.12);border-radius:9999px;background:rgba(255,255,255,.06);color:#d5d5db;font-size:11px;letter-spacing:-.01em;transition:background .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease)}a.direction-project:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
+    .page-head{padding:160px 0 28px}.page-head .eyebrow{margin-bottom:14px}.page-head p:last-child{margin:13px 0 0;color:#a1a1aa;font-size:14px}.catalog{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,.8fr);gap:15px;padding-bottom:90px}.game{padding:30px;min-height:345px;display:flex;flex-direction:column;transform-style:preserve-3d;will-change:transform;transition:transform .28s var(--ease),border-color .3s}.game-meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;color:#a1a1aa;font-size:11px;letter-spacing:.04em}.available{border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 10px;letter-spacing:0;color:#d5d5db}.game h2{margin:43px 0 9px;font-size:clamp(38px,5vw,56px);letter-spacing:-.075em;font-weight:650}.tags{color:#b7b7bf;font-size:12px}.game>p{max-width:570px;margin:18px 0 26px;color:#b1b1b9;font-size:14px;line-height:1.8}.game .pill{align-self:flex-start;margin-top:auto}.code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;color:#d7d7de}.slot{min-height:345px;padding:25px;display:flex;flex-direction:column;justify-content:space-between;opacity:.75;transform-style:preserve-3d;will-change:transform;transition:transform .28s var(--ease)}.slot-icon{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.15);border-radius:14px;color:#aaa;font-size:18px}.slot h3{font-size:16px;font-weight:550;letter-spacing:-.03em;margin:0 0 8px}.slot p{margin:0;color:#9999a2;font-size:13px;line-height:1.7}
+    .about-card{max-width:740px;padding:30px;margin:0 0 92px}.about-card h2{font-size:22px;letter-spacing:-.05em;margin:0 0 15px}.about-card p{color:#b4b4bc;font-size:14px;line-height:1.85;margin:0}.about-card p+p{margin-top:12px}.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.contact-links .pill{min-height:48px;padding:0 20px}.footer{border-top:1px solid rgba(255,255,255,.1);padding:22px 0 27px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px}.footer .brand{font-size:13px}.footer p{margin:0;color:#85858e;font-size:11px}.footer-meta{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.footer-contacts{display:flex;align-items:center;gap:7px}.footer-contacts a{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(255,255,255,.12);border-radius:50%;color:#a1a1aa;transition:background .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease)}.footer-contacts a:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.26);color:#fff}
     @media(max-width:720px){.wrap{width:calc(100% - 32px)}.island{top:12px;gap:10px;padding:6px 7px 6px 14px}.brand{font-size:12px}.nav button{padding:9px 8px;font-size:11px}.hero{padding:150px 0 62px}.hero h1{font-size:clamp(64px,16vw,100px)}.hero-copy{max-width:490px;font-size:15px}.section{padding-bottom:65px}.cards{grid-template-columns:1fr}.direction{min-height:155px}.direction h3{margin-top:30px}.catalog{grid-template-columns:1fr;padding-bottom:65px}.game{min-height:340px}.slot{min-height:205px}.page-head{padding-top:140px}}
-    @media(max-width:430px){.island{gap:5px;padding-left:12px}.brand{font-size:11px}.nav{gap:0}.nav button{padding-inline:6px;font-size:10px}.badge{width:14px;height:14px;margin-left:3px;font-size:8px}.hero{padding-top:145px}.hero h1{font-size:62px}.hero-copy{font-size:14px}.glass{border-radius:23px}.game{padding:23px}.footer-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:430px){.island{gap:5px;padding-left:12px}.brand{font-size:11px}.nav{gap:0}.nav button{padding-inline:6px;font-size:10px}.badge{width:14px;height:14px;margin-left:3px;font-size:8px}.hero{padding-top:145px}.hero h1{font-size:62px}.hero-copy{font-size:14px}.glass{border-radius:23px}.game{padding:23px}.about-card{padding:23px}.footer-inner{align-items:flex-start;flex-direction:column}}
     @media(hover:none){.pill:before{opacity:.4}.direction,.game,.slot{transform:none!important}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9 22 2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  </svg>
   <div class="ambient" aria-hidden="true"><div class="orb blue"></div><div class="orb silver"></div><div class="orb deep"></div></div>
   <header class="island" aria-label="Навигация">
     <a class="brand" href="#overview" aria-label="DLS Dev — обзор">DLS Dev</a>
     <nav class="nav" aria-label="Разделы">
       <button type="button" data-page="overview" aria-current="page">Обзор</button>
-      <button type="button" data-page="games">Игры<span class="badge">1</span></button>
+      <button type="button" data-page="games">Игры<span class="badge">3</span></button>
       <button type="button" data-page="studio">О студии</button>
     </nav>
   </header>
@@ -39,36 +64,59 @@
         <p class="eyebrow">Студия разработки Давида Лайта</p>
         <h1 id="overview-title">DLS Dev</h1>
         <p class="hero-copy">Студия разработки Давида Лайта. Создаём игры и сервисы, в которые приятно возвращаться.</p>
-        <button class="pill magnetic" type="button" data-page="games">Открыть каталог игр <span class="arrow" aria-hidden="true">↗</span></button>
+        <button class="pill magnetic" type="button" data-page="games">Открыть каталог игр <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span></button>
       </div>
       <section class="section" aria-labelledby="directions-title">
         <div class="section-head"><h2 id="directions-title">Направления</h2><p class="section-note">Идеи, воплощённые в цифровые продукты.</p></div>
         <div class="cards">
-          <article class="glass direction tilt"><span class="card-number">01</span><h3>Браузерные проекты</h3><p>Игры и сервисы, доступные в браузере на компьютере и смартфоне.</p></article>
-          <article class="glass direction tilt"><span class="card-number">02</span><h3>Мобильные релизы</h3><p>Игровые проекты для смартфонов — дома, в дороге и вместе с друзьями.</p></article>
-          <article class="glass direction tilt"><span class="card-number">03</span><h3>Инструменты</h3><p>Веб-инструменты и сервисы для повседневных задач.</p></article>
+          <article class="glass direction tilt"><span class="card-number">01</span><h3>Браузерные проекты</h3><p>Игры и сервисы, доступные в браузере на компьютере и смартфоне.</p><a class="direction-project" href="#games" data-page="games">DLS Drop</a></article>
+          <article class="glass direction tilt"><span class="card-number">02</span><h3>Мобильные релизы</h3><p>Игровые проекты для смартфонов — дома, в дороге и вместе с друзьями.</p><a class="direction-project" href="#games" data-page="games">GD Strike</a></article>
+          <article class="glass direction tilt"><span class="card-number">03</span><h3>Инструменты</h3><p>Веб-инструменты и сервисы для разработчиков и повседневных задач.</p><a class="direction-project" href="#games" data-page="games">DLS AI Gateway</a></article>
         </div>
       </section>
     </section>
     <section class="page" id="games" aria-labelledby="games-title" hidden>
-      <div class="page-head"><p class="eyebrow">Витрина проектов</p><h1 id="games-title">Игры</h1><p>Игровые проекты DLS Dev.</p></div>
+      <div class="page-head"><p class="eyebrow">Витрина проектов</p><h1 id="games-title">Игры</h1><p>Игры и сервисы DLS Dev.</p></div>
       <div class="catalog">
         <article class="glass game tilt">
           <div class="game-meta"><span>ИГРА СТУДИИ</span><span class="available">Доступна</span></div>
           <h2>DLS Drop</h2>
           <div class="tags">Web <span aria-hidden="true">•</span> ПК и iOS / Android</div>
           <p>Симулятор открытия кейсов, крафтов и мини-игр на Дубли. Кейсы классов, 143-й школы и редкие предметы.</p>
-          <a class="pill magnetic" href="https://dlsdrop.dlsdev.site" target="_blank" rel="noopener noreferrer">Играть в DLS Drop <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="pill magnetic" href="https://dlsdrop.dlsdev.site" target="_blank" rel="noopener noreferrer">Играть в DLS Drop <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span></a>
         </article>
-        <aside class="glass slot tilt"><span class="slot-icon" aria-hidden="true">＋</span><div><h3>Новый проект в разработке</h3><p>Скоро здесь появится следующий проект студии.</p></div></aside>
+        <article class="glass game tilt">
+          <div class="game-meta"><span>ИГРА СТУДИИ</span><span class="available">Мобильная • Доступна</span></div>
+          <h2>GD Strike</h2>
+          <div class="tags">Android <span aria-hidden="true">•</span> RuStore</div>
+          <p>Шутер от первого лица, собранный на движке Godot, без рекламы и внутриигровых покупок.</p>
+          <a class="pill magnetic" href="https://apps.rustore.ru/app/com.davidlite.godotstrike" target="_blank" rel="noopener noreferrer">Открыть в RuStore <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span></a>
+        </article>
+        <article class="glass game tilt">
+          <div class="game-meta"><span>СЕРВИС СТУДИИ</span><span class="available">Инструмент • Доступен</span></div>
+          <h2>DLS AI Gateway</h2>
+          <div class="tags">API <span aria-hidden="true">•</span> Формат OpenAI</div>
+          <p>API-шлюз для разработчиков — прокси с ключами, лимитами и поддержкой моделей в формате OpenAI (<span class="code">/v1/chat/completions</span>).</p>
+          <a class="pill magnetic" href="https://api.dlsdev.site/" target="_blank" rel="noopener noreferrer">Открыть шлюз <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow-ur"/></svg></span></a>
+        </article>
+        <aside class="glass slot tilt"><span class="slot-icon" aria-hidden="true"><svg class="ic"><use href="#i-plus"/></svg></span><div><h3>Новый проект в разработке</h3><p>Скоро здесь появится следующий проект студии.</p></div></aside>
       </div>
     </section>
     <section class="page" id="studio" aria-labelledby="studio-title" hidden>
       <div class="page-head"><p class="eyebrow">DLS DEV</p><h1 id="studio-title">О студии</h1><p>Независимая студия разработки Давида Лайта.</p></div>
-      <article class="glass about-card tilt"><h2>Давид Лайт</h2><p>DLS Dev — студия разработки Давида Лайта. Мы создаём игры и веб-сервисы, уделяя внимание понятному интерфейсу и удовольствию от использования.</p><p>Первый игровой проект студии — DLS Drop, браузерный симулятор с кейсами, крафтами и мини-играми. Новые проекты появятся в каталоге по мере готовности.</p></article>
+      <article class="glass about-card tilt"><h2>Давид Лайт</h2><p>DLS Dev — студия разработки Давида Лайта. Мы создаём игры и веб-сервисы, уделяя внимание понятному интерфейсу и удовольствию от использования.</p><p>Первый игровой проект студии — DLS Drop, браузерный симулятор с кейсами, крафтами и мини-играми. В каталоге также — GD Strike и API-шлюз DLS AI Gateway. Новые проекты появляются в каталоге по мере готовности.</p></article>
+      <article class="glass about-card tilt" aria-labelledby="contacts-title">
+        <h2 id="contacts-title">Контакты</h2>
+        <p>По вопросам сотрудничества и предложениям — пишите напрямую.</p>
+        <div class="contact-links">
+          <a class="pill magnetic" href="https://www.youtube.com/@DavidliteYT" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-youtube"/></svg>YouTube</a>
+          <a class="pill magnetic" href="https://t.me/Davidlites" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>Telegram</a>
+          <a class="pill magnetic" href="mailto:shkoladrop.contact@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>shkoladrop.contact@gmail.com</a>
+        </div>
+      </article>
     </section>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#overview">DLS Dev</a><p>© 2026 DLS Dev. Студия разработки Давида Лайта.</p></div></footer>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#overview">DLS Dev</a><div class="footer-meta"><p>© 2026 DLS Dev. Студия разработки Давида Лайта.</p><div class="footer-contacts"><a href="https://www.youtube.com/@DavidliteYT" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="ic"><use href="#i-youtube"/></svg></a><a href="https://t.me/Davidlites" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg class="ic"><use href="#i-send"/></svg></a><a href="mailto:shkoladrop.contact@gmail.com" aria-label="Электронная почта"><svg class="ic"><use href="#i-mail"/></svg></a></div></div></div></footer>
   <script>
     (() => {
       const pages = [...document.querySelectorAll('.page')];
@@ -88,7 +136,10 @@
         if (updateHash && location.hash !== `#${id}`) history.replaceState(null, '', `#${id}`);
         window.scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
       }
-      document.querySelectorAll('[data-page]').forEach(button => button.addEventListener('click', () => showPage(button.dataset.page)));
+      document.querySelectorAll('[data-page]').forEach(button => button.addEventListener('click', event => {
+        event.preventDefault();
+        showPage(button.dataset.page);
+      }));
       document.querySelectorAll('a.brand').forEach(link => link.addEventListener('click', event => {
         event.preventDefault();
         showPage('overview');
